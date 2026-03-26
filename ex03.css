@@ -1,0 +1,55 @@
+.login-container {
+    width: 400px;
+    margin: 100px auto;
+    padding: 40px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    font-family: 'Helvetica', sans-serif;
+}
+
+h1 { text-align: center; margin-bottom: 30px; }
+
+.form-group { margin-bottom: 20px; }
+label { display: block; margin-bottom: 10px; font-weight: bold; }
+
+.input-with-icon { position: relative; }
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.options { margin-bottom: 20px; font-size: 14px; }
+
+#loginBtn {
+    width: 100%;
+    padding: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-links {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+.footer-links a { color: #007bff; text-decoration: none; }

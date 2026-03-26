@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./ex05.css">
+</head>
+
+<body>
+    <div class="container">
+        <button id="show-modal">ADD BOOKMARK</button>
+
+        <!-- ブックマークが表示されるエリア -->
+        <div id="bookmarks-container" class="bookmarks-grid"></div>
+    </div>
+
+    <!-- 入力用モーダル -->
+    <div class="modal-container" id="modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Add Bookmark</h3>
+                <span id="close-modal">&times;</span>
+            </div>
+            <div class="modal-content">
+                <form id="bookmark-form">
+                    <label>Website Name</label>
+                    <input type="text" id="website-name" required>
+                    <label>Website URL</label>
+                    <input type="url" id="website-url" required>
+                    <button type="submit">Save</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="./ex05.js"></script>
+</body>
+
+</html>

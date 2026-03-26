@@ -1,0 +1,65 @@
+body {
+    background-color: #311b92; /* 紫系の背景色 */
+    background-image: url('path_to_your_pattern.png'); /* 錨マークのパターンがあれば指定 */
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+#show-modal {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px 40px;
+    border: 2px solid white;
+    font-size: 24px;
+    cursor: pointer;
+    margin-top: 50px;
+}
+
+/* ブックマークカードのデザイン */
+.bookmarks-grid {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.bookmark-item {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.bookmark-item a { color: white; text-decoration: none; font-weight: bold; }
+
+.delete-icon {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    color: #ccc;
+}
+
+/* モーダルのスタイル */
+.modal-container {
+    display: none; /* 初期状態は非表示 */
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal {
+    background-color: white;
+    width: 400px;
+    margin: 15% auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.modal-header { background-color: #673ab7; color: white; padding: 15px; display: flex; justify-content: space-between; }
+.modal-content { padding: 20px; }
+input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; }
